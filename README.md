@@ -4,6 +4,13 @@
 
 An English-language, undergraduate learning lab for AI-assisted dashboard design. It guides students from a dataset to an independently implemented and evaluated dashboard. It does not generate or host the dashboard, call an AI API, or automatically send data to a chatbot.
 
+## Two ways to learn
+
+- [Guided journey](https://hadifadl.github.io/dashboard-architect/wizard/): beginner-friendly, one question or activity at a time, with ten sequential missions, a mission map, visual chart challenge, and learning portfolio. The original workspace is unchanged apart from a navigation link.
+- [Advanced workspace](https://hadifadl.github.io/dashboard-architect/): all stage tools visible together, for independent work.
+
+Both versions use the same lessons and prompt engine. Each saves its own progress locally; export/import JSON to transfer project data between them. Wizard-specific challenge data is retained in wizard exports, but the advanced workspace does not track the extra visual challenge. In the wizard, correct quizzes, reflections and validation checks are required to complete missions. The student can revisit completed missions; changing decisions requires downstream review. Open `/wizard/` on the local server for the guided experience.
+
 ## Run locally
 
 No build or package installation is required. From the repository root:
@@ -16,7 +23,7 @@ Open http://localhost:8000. Use a modern browser. Opening index.html directly wi
 
 ## Publish with GitHub Pages
 
-In repository Settings → Pages, select **Deploy from a branch**, then **main** and **/(root)**, and save. Once deployment succeeds, the expected URL is https://hadifadl.github.io/dashboard-generator/. The repository includes .nojekyll; no build pipeline is required.
+In repository Settings → Pages, select **Deploy from a branch**, then **main** and **/(root)**, and save. Once deployment succeeds, the expected URL is https://hadifadl.github.io/dashboard-architect/. The repository includes .nojekyll; no build pipeline is required.
 
 ## Learning flow
 

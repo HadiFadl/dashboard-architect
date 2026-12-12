@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en" data-theme="system">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Ten guided missions to learn AI-assisted dashboard design, from data to decisions.">
+<title>Dashboard Architect · Guided Journey</title><link rel="icon" type="image/x-icon" sizes="16x16" href="../favicon.ico"><link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="./wizard.css"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="./"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Dashboard <b>Architect</b><small>GUIDED JOURNEY</small></span></a><div class="top-actions"><a class="workspace-link" href="../">Advanced workspace ↗</a><label class="compact">Theme <select id="theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label><button class="subtle" id="menu" aria-expanded="false" aria-controls="tools">Project tools</button></div></header>
+<div id="tools" hidden><span id="save-status" role="status"></span><button id="save" class="subtle">Export project</button><button id="open" class="subtle">Import project</button><input id="import" type="file" accept=".json,application/json" hidden><button id="portfolio" class="subtle">Learning portfolio</button><button id="home" class="subtle">Home</button><button id="reset" class="plain">New journey</button></div>
+<main id="main" tabindex="-1"></main>
+<footer class="site-footer"><span>Dashboard Architect · Learn by doing</span><span>AI assists. You decide. · <a href="https://github.com/HadiFadl/dashboard-architect">GitHub</a></span></footer>
+<div id="toast" role="status" aria-live="polite"></div><dialog id="map-dialog" aria-labelledby="map-title"><div class="dialog-head"><h2 id="map-title">Your mission map</h2><button id="close-map" class="subtle">Close</button></div><div id="map-list"></div></dialog>
+<dialog id="report-dialog" aria-labelledby="report-title"><div class="dialog-head"><h2 id="report-title">Learning portfolio</h2><button id="close-report" class="subtle">Close</button></div><div class="report-actions"><button id="markdown">Download Markdown</button><button id="print" class="subtle">Print / Save PDF</button></div><article id="report-body"></article></dialog>
+<script type="module" src="./wizard.js"></script></body></html>
