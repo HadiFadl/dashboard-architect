@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en" data-theme="system">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Learn to think, design, prompt and build dashboards with AI assistance.">
+<title>Dashboard Architect · Data to decisions</title><link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<a class="skip" href="#workspace">Skip to workspace</a>
+<header class="top"><a class="brand" href="./"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Dashboard <b>Architect</b><small>THE AI-ASSISTED DESIGN LAB</small></span></a>
+<div class="top-actions"><span id="save-status" role="status">Local project</span><label class="compact">Theme <select id="theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label><button id="export-json" class="subtle">Save project</button><button id="import-button" class="subtle">Open</button><input id="import-file" type="file" accept=".json,application/json" hidden></div></header>
+<section class="hero"><div><div class="eyebrow">A GUIDED LEARNING JOURNEY <span> / </span> 10 STAGES</div><h1>From raw data<br>to <em>meaningful decisions.</em></h1><p>Think first. Prompt with purpose. Build outside the lab. You are the architect; AI is your assistant.</p></div><div class="hero-diagram" aria-hidden="true"><div class="orb"><span>DATA</span><b>01</b></div><span class="beam"></span><div class="orb middle"><span>DESIGN</span><b>05</b></div><span class="beam"></span><div class="orb last"><span>INSIGHT</span><b>10</b></div></div></section>
+<div class="projectbar"><label>Project name<input id="project-name" placeholder="My dashboard project" maxlength="120"></label><label>Learning mode<select id="mode"><option value="guided">Guided learning</option><option value="collaborative">Collaborative</option><option value="direct">Direct assistance</option></select></label><label>Implementation target<select id="platform"><option>Technology-independent</option><option>Power BI</option><option>Tableau</option><option>Excel</option><option>Python (Streamlit / Plotly / Dash)</option><option>Web (HTML / CSS / JavaScript)</option></select></label><div class="progress-wrap"><div><b id="progress-text">0 / 10</b> verified stages</div><progress id="progress" max="10" value="0"></progress></div></div>
+<div class="shell"><aside class="journey"><div class="eyebrow">YOUR ROADMAP</div><nav id="stage-nav" aria-label="Learning stages"></nav><button id="report" class="subtle full">Project report ↗</button><button id="reset" class="plain full">Start a new project</button><p class="small">Progress stays in this browser. Save a project file to transfer it to another device.</p></aside>
+<main id="workspace" tabindex="-1"><div id="stage-head"></div><div class="studio"><div id="lesson-column"></div><div id="prompt-column"></div></div><footer id="stage-footer"></footer></main></div>
+<footer class="site-footer"><span>Dashboard Architect · Educational tool</span><span>No AI API · No dashboard generation · <a href="https://github.com/HadiFadl/dashboard-generator">Source on GitHub</a></span></footer>
+<dialog id="report-dialog"><div class="dialog-head"><h2>Project learning report</h2><button id="close-report" aria-label="Close report">Close</button></div><p>Review your decisions, evidence and prompt history. Unverified stages are clearly marked.</p><div class="report-actions"><button id="download-md">Download Markdown</button><button id="print-report">Print / Save PDF</button></div><article id="report-body"></article></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="./app.js"></script></body></html>
